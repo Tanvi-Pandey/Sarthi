@@ -4,11 +4,25 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sarthi Academy</title>
+  <style>
+  :root { --bg:#f3f7f5; --ink:#12352f; --accent:#f2b705; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:1.1rem/1.6 system-ui, sans-serif; }
+  header, main, footer { max-width:42rem; margin:auto; padding:1.25rem; }
+  h1 { font-size:clamp(2rem, 8vw, 3.2rem); line-height:1.15; }
+  .btn { display:inline-block; margin:0 .5rem .5rem 0; padding:.7rem 1.2rem;
+         background:var(--accent); color:var(--ink); border-radius:6px;
+         font-weight:600; text-decoration:none; }
+  footer { font-size:.9rem; }
+  </style>
 </head>
 <body>
   <main>
     <h1>Confidence and discipline for life beyond marks.</h1>
     <p>Training, life skills and mentorship for students.</p>
+    <a class="btn" href="#register">Register as a student</a>
+    <a class="btn" href="#register">Register my child</a>
     <a href="#register">Register as a student</a>
     <a href="#register">Register my child</a>
     <section id="register">
